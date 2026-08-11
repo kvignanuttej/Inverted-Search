@@ -1,0 +1,4 @@
+apple lion cat
+banana lion tiger
+dog apple lion
+mango elephant cat

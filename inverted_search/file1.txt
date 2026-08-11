@@ -1,0 +1,4 @@
+apple mango apple cat
+dog apple orange
+cat mango banana
+grape apple dog
